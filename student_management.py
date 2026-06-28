@@ -15,9 +15,10 @@ from datetime import datetime
 # ─────────────────────────────────────────────
 # FILE NAMES
 # ─────────────────────────────────────────────
-CSV_FILE  = "student.csv"      # stores basic student info
-JSON_FILE = "students.json"     # stores extra student details
-LOG_FILE  = "student_system.log"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+CSV_FILE = os.path.join(BASE_DIR, "student.csv")      # stores basic student info
+JSON_FILE = os.path.join(BASE_DIR, "students.json")   # stores extra student details
+LOG_FILE = os.path.join(BASE_DIR, "student_system.log")
 
 # ─────────────────────────────────────────────
 # LOGGING SETUP
@@ -111,8 +112,11 @@ def write_csv(students):
 def read_json():
     """Return the JSON dict {reg_no: {details}} or {} if missing."""
     try:
-        with open(JSON_FILE) as f:
-            return json.load(f)
+        with open(JSON_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                return data
+            return {}
     except FileNotFoundError:
         return {}
     except json.JSONDecodeError as e:
@@ -122,8 +126,9 @@ def read_json():
 def write_json(data):
     """Save the dict to the JSON file, nicely formatted."""
     try:
-        with open(JSON_FILE, "w") as f:
+        with open(JSON_FILE, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=4)
+            f.write("\n")
     except Exception as e:
         log(f"Error writing JSON: {e}", "error")
         raise
@@ -240,7 +245,7 @@ def search_student():
     print("\n── Search Student ───────────────────────")
     try:
         reg_no = get_input("Enter registration number: ").upper()
-
+        
         # Look in CSV
         students = read_csv()
         found = next((s for s in students if s.get("reg_no") == reg_no), None)

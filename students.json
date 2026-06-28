@@ -1,1 +1,35 @@
-{}
+{
+    "24/U/1001": {
+        "address": "Kikoni, Kampala",
+        "contact": "0701234567",
+        "program": "Day"
+    },
+    "24/U/1002": {
+        "address": "Wandegeya, Kampala",
+        "contact": "0782345678",
+        "program": "Day"
+    },
+    "24/U/1003": {
+        "address": "Ntinda, Kampala",
+        "contact": "0753456789",
+        "program": "Evening"
+    },
+    "23/U/0555": {
+        "address": "Nansana, Wakiso",
+        "contact": "0774567890",
+        "program": "Day"
+    },
+    "23/U/0789": {
+        "address": "Nakulabye, Kampala",
+        "contact": "0706789012",
+        "program": "Evening"
+    },
+
+
+
+    "12/U/5673": {
+        "address": "jinja",
+        "contact": "3456789",
+        "program": "Evening"
+    }
+}

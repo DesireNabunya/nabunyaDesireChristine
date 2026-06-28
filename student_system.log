@@ -36,3 +36,24 @@
 2026-06-28 18:07:57 | INFO | Deleted student: 23/U/6758
 2026-06-28 18:08:04 | INFO | Viewed all students – list is empty.
 2026-06-28 18:09:02 | INFO | Program interrupted by user (Ctrl+C).
+2026-06-28 18:32:00 | INFO | ========================================
+2026-06-28 18:32:00 | INFO | System started
+2026-06-28 18:32:50 | INFO | Added student: 12/U/5673 – Tendo Daisy
+2026-06-28 18:32:57 | INFO | Viewed all students – 6 record(s) shown.
+2026-06-28 18:33:20 | WARNING | Invalid menu choice: 24/U/1001
+2026-06-28 18:33:37 | INFO | Searched for student: 24/U/1001 – found.
+2026-06-28 18:38:23 | INFO | Program interrupted by user (Ctrl+C).
+2026-06-28 18:40:53 | INFO | ========================================
+2026-06-28 18:40:53 | INFO | System started
+2026-06-28 18:41:08 | INFO | Searched for student: 24/U/1001 – found.
+2026-06-28 18:41:41 | INFO | Viewed all students – 6 record(s) shown.
+2026-06-28 18:42:09 | WARNING | Invalid menu choice: "c:\Users\Desire\Desktop\Nabunya Desire Christine\nabunyaDesireChristine\myenv\Scripts\python.exe" "c:/Users/Desire/Desktop/Nabunya Desire Christine/nabunyaDesireChristine/student_management.py"
+2026-06-28 18:42:17 | INFO | Viewed all students – 6 record(s) shown.
+2026-06-28 18:44:07 | WARNING | Invalid menu choice: "c:\Users\Desire\Desktop\Nabunya Desire Christine\nabunyaDesireChristine\myenv\Scripts\python.exe" "c:/Users/Desire/Desktop/Nabunya Desire Christine/nabunyaDesireChristine/student_management.py"
+2026-06-28 18:44:21 | INFO | Searched for student: 24/U/1001 – found.
+2026-06-28 18:46:23 | INFO | Program interrupted by user (Ctrl+C).
+2026-06-28 18:49:38 | INFO | ========================================
+2026-06-28 18:49:38 | INFO | System started
+2026-06-28 18:49:51 | INFO | Searched for student: 24/U/1001 – found.
+2026-06-28 18:50:16 | INFO | Viewed all students – 6 record(s) shown.
+2026-06-28 18:52:10 | INFO | Program interrupted by user (Ctrl+C).
