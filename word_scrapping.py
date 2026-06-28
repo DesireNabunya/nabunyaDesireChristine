@@ -173,7 +173,7 @@ def format_results(users, high_spenders_emails, ny_users, total_purchases, oldes
 
 def main():
     """
-    Main execution function - orchestrates all 5 team functions.
+    Main execution function - orchestrates all 5  functions.
     """
     print("\n Starting List-Processor Web Scraper...\n")
     
